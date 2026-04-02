@@ -1,73 +1,76 @@
-# Welcome to your Lovable project
+# Pondi Vibes Escapade
 
-## Project info
+Welcome to **Pondi Vibes Escapade**! This project is a full-stack web application showcasing the beauty, culture, and experiences of Pondicherry (Puducherry).
 
-**URL**: https://lovable.dev/projects/98980f4e-fae8-4a6e-ad25-f62e57995b8a
+## Project Overview
 
-## How can I edit this code?
+This repository contains both the frontend and backend of the application:
+- **Frontend**: A modern, responsive user interface to explore different places to visit, foods to try, and things to do in Pondy. Also includes user authentication UI.
+- **Backend**: A REST API built with Express and MongoDB to handle user registration, logins, and any app data.
 
-There are several ways of editing your application.
+## Technologies Used
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/98980f4e-fae8-4a6e-ad25-f62e57995b8a) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
+**Frontend**
+- React (with TypeScript)
+- Vite (Build Tool)
 - Tailwind CSS
+- shadcn/ui components
 
-## How can I deploy this project?
+**Backend**
+- Node.js & Express
+- MongoDB (via Mongoose)
+- JWT (JSON Web Tokens) for authentication
+- bcryptjs for password hashing
 
-Simply open [Lovable](https://lovable.dev/projects/98980f4e-fae8-4a6e-ad25-f62e57995b8a) and click on Share -> Publish.
+## Getting Started
 
-## Can I connect a custom domain to my Lovable project?
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine. You will also need a MongoDB database (you can use MongoDB Atlas for a free cloud cluster).
 
-Yes, you can!
+### 1. Running the Backend
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+1. Navigate to the backend directory:
+   ```sh
+   cd backend
+   ```
+2. Install dependencies:
+   ```sh
+   npm install
+   ```
+3. Set up your environment variables:
+   Create a `.env` file inside the `backend` folder and add your specific configurations:
+   ```env
+   PORT=5000
+   MONGO_URI=your_mongodb_connection_string
+   JWT_SECRET=your_jwt_secret
+   ```
+4. Start the backend development server:
+   ```sh
+   npx nodemon server.js
+   # or
+   node server.js
+   ```
+   The backend should now be running on `http://localhost:5000`.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### 2. Running the Frontend
+
+1. Open a new terminal and make sure you are in the project root:
+   ```sh
+   cd pondi-vibes-escapade-main
+   ```
+2. Install frontend dependencies:
+   ```sh
+   npm install
+   ```
+3. Start the Vite development server:
+   ```sh
+   npm run dev
+   ```
+4. Access the frontend locally by navigating to `http://localhost:8080` (or whichever port Vite assigns) in your web browser.
+
+## Contributing
+
+1. Fork the repo and create a new branch (`git checkout -b feature/your-feature`)
+2. Commit your changes (`git commit -am 'Add some feature'`)
+3. Push the branch to the remote repo (`git push origin feature/your-feature`)
+4. Create a Pull Request!
